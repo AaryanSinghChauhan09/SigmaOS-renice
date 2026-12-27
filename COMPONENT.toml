@@ -1,5 +1,5 @@
 [component]
-name = "renice"
+name = "SigmaOS-renice"
 tier = 2
 stability = "scaffold"
 language = "rust"
