@@ -4,7 +4,7 @@ tier = 2
 stability = "scaffold"
 language = "rust"
 license = "GPL-3.0-or-later"
-description = "SigmaOS renice component"
+description = "Process priority adjustment — renice by pid/name/user with permission checks"
 upstream = []
 
 [contract]
