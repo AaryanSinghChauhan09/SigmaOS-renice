@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-renice"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "Process priority adjustment — renice by pid/name/user with permission checks"
