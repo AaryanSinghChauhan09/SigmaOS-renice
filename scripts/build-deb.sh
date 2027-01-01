@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: Process priority adjustment — renice by pid/name/user with permission checks
- Process priority adjustment — renice by pid/name/user with permission checks
+ SigmaOS component: Process priority adjustment — renice by pid/name/user with permission checks
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
