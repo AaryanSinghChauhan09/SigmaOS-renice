@@ -1,6 +1,7 @@
 ## SigmaOS-renice
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-renice — Development Plan
 - [renice_Wiki](renice_Wiki.md) — SigmaOS-renice Component Wiki
 
 ## Fleet
